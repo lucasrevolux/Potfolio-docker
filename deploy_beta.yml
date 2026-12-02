@@ -1,0 +1,58 @@
+# Nome da pipeline que aparecerá na aba Actions do GitHub
+name: Java CI
+
+# Define quando a pipeline será executada
+on:
+  # Executa quando uma Pull Request é aberta ou atualizada
+  # com destino à branch main
+  pull_request:
+    branches: [main]
+
+# Define os trabalhos que serão executados na pipeline
+jobs:
+
+  # Nome do trabalho. Poderia ser test, build ou outro nome.
+  test:
+
+    # Define o ambiente onde o trabalho será executado.
+    # Neste caso, uma máquina virtual com Ubuntu disponibilizada pelo GitHub.
+    runs-on: ubuntu-latest
+
+    # Define as etapas que serão executadas dentro deste trabalho.
+    # Elas são executadas na ordem em que aparecem.
+    steps:
+
+      # ETAPA 1: Obter o código do repositório
+      - name: Baixar código
+
+        # Utiliza uma ação pronta do GitHub Actions
+        # para disponibilizar os arquivos do repositório no ambiente.
+        uses: actions/checkout@v6
+
+      # ETAPA 2: Configurar o ambiente Java
+      - name: Configurar Java
+
+        # Utiliza uma ação pronta para instalar/configurar o Java.
+        uses: actions/setup-java@v5
+
+        # Define os parâmetros utilizados pela ação acima.
+        with:
+
+          # Escolhe a distribuição Temurin do Java.
+          distribution: temurin
+
+          # Define a versão do Java que será utilizada.
+          # O projeto precisa ser compatível com essa versão.
+          java-version: '21'
+
+          # Habilita o cache de dependências do Maven,
+          # ajudando a acelerar execuções futuras da pipeline.
+          cache: maven
+
+      # ETAPA 3: Compilar, testar e verificar o projeto
+      - name: Testar e construir
+
+        # Executa um comando de terminal no ambiente Ubuntu.
+        # O Maven executa as fases do build até verify,
+        # conforme a configuração do projeto.
+        run: mvn --batch-mode verify

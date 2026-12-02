@@ -1,0 +1,14 @@
+{
+  "name": "lucas-portfolio-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API de estudo para o portfólio de Lucas Carvalho",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}

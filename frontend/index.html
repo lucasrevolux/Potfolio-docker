@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portfólio de Lucas Carvalho — DevOps, desenvolvimento e cloud.">
+  <title>Lucas Carvalho | DevOps & Desenvolvimento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="topbar">
+    <a class="brand" href="#inicio"><span class="brand-mark">LC</span><span>lucas<span class="muted">.dev</span></span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#sobre">Sobre</a><a href="#skills">Skills</a><a href="#trajetoria">Trajetória</a><a href="#contato">Contato</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Alternar tema">◐ <span>Tema</span></button>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="inicio">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> DISPONÍVEL PARA CONSTRUIR COISAS LEGAIS</div>
+        <h1>Olá, eu sou<br><span class="gradient-text">Lucas Carvalho.</span></h1>
+        <p class="hero-lead">Conecto desenvolvimento, infraestrutura e automação para transformar ideias em soluções confiáveis.</p>
+        <div class="hero-tags"><span>DevOps</span><span>Cloud & AWS</span><span>Backend</span></div>
+        <div class="hero-actions"><a class="button primary" href="#trajetoria">Conheça minha trajetória <span>↘</span></a><a class="text-link" href="#contato">Vamos conversar <span>↗</span></a></div>
+      </div>
+      <div class="hero-card">
+        <div class="card-top"><span class="window-dots"><i></i><i></i><i></i></span><span class="mono">lucas@portfolio:~</span><span class="status">● online</span></div>
+        <div class="terminal">
+          <p><span class="terminal-muted">$</span> whoami</p><h2>Lucas Carvalho</h2>
+          <p><span class="terminal-muted">$</span> cat current_focus.txt</p>
+          <ul><li>☁️ Cloud & infraestrutura</li><li>⚙️ Automação e containers</li><li>⌘ Desenvolvimento backend</li></ul>
+          <p><span class="terminal-muted">$</span> <span id="terminalCommand">docker compose up</span><span class="cursor">▌</span></p>
+          <div class="terminal-output"><span>✔</span> serviços prontos para aprender</div>
+        </div>
+        <div class="card-bottom"><span>BUILDING • LEARNING • SHARING</span><span>v1.0.0</span></div>
+      </div>
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+    </section>
+
+    <section class="ticker" aria-label="Áreas de conhecimento"><div>DEVOPS <b>✳</b> JAVA <b>✳</b> DOCKER <b>✳</b> AWS CLOUD <b>✳</b> BACKEND <b>✳</b> DATABASES <b>✳</b> NETWORKING <b>✳</b> DEVOPS <b>✳</b> JAVA <b>✳</b> DOCKER <b>✳</b> AWS CLOUD <b>✳</b></div></section>
+
+    <section class="section-wrap about section-pad" id="sobre">
+      <div class="section-label">01 / SOBRE MIM</div>
+      <div class="about-grid"><h2>Curiosidade técnica.<br><span class="muted">Mentalidade de evolução.</span></h2>
+        <div><p>Sou profissional de tecnologia com atuação em DevOps e desenvolvimento, interessado em criar ambientes bem estruturados, automatizar processos e entender sistemas de ponta a ponta.</p><p>Minha trajetória combina experiência prática, formação técnica, colaboração com outras pessoas e vontade constante de aprender.</p><div class="stat-row"><div><strong>3<span>+</span></strong><small>frentes de atuação</small></div><div><strong>∞</strong><small>vontade de aprender</small></div><div><strong>01</strong><small>passo de cada vez</small></div></div></div>
+      </div>
+    </section>
+
+    <section class="section-wrap section-pad skills-section" id="skills">
+      <div class="section-label">02 / STACK & FERRAMENTAS</div><div class="section-heading"><h2>Ferramentas no meu <span class="gradient-text">cinto.</span></h2><p>Selecione uma categoria para explorar.</p></div>
+      <div class="filter-row" role="group" aria-label="Filtrar habilidades"><button class="filter active" data-filter="all">Tudo</button><button class="filter" data-filter="devops">DevOps & Cloud</button><button class="filter" data-filter="dev">Desenvolvimento</button><button class="filter" data-filter="infra">Infra & Dados</button></div>
+      <div class="skill-grid">
+        <article class="skill-card" data-category="devops"><span class="skill-icon">◈</span><h3>Docker</h3><p>Containers e ambientes reproduzíveis</p><span class="skill-category">DEVOPS</span></article>
+        <article class="skill-card" data-category="devops"><span class="skill-icon">☁</span><h3>AWS & Cloud</h3><p>Fundamentos de nuvem e serviços</p><span class="skill-category">CLOUD</span></article>
+        <article class="skill-card" data-category="dev"><span class="skill-icon">J</span><h3>Java</h3><p>Lógica e desenvolvimento backend</p><span class="skill-category">BACKEND</span></article>
+        <article class="skill-card" data-category="dev"><span class="skill-icon">⌘</span><h3>Backend</h3><p>APIs e integração entre sistemas</p><span class="skill-category">DEVELOPMENT</span></article>
+        <article class="skill-card" data-category="infra"><span class="skill-icon">▤</span><h3>Banco de dados</h3><p>Persistência e consultas de dados</p><span class="skill-category">DATA</span></article>
+        <article class="skill-card" data-category="infra"><span class="skill-icon">⌁</span><h3>Redes</h3><p>Conectividade e fundamentos de infraestrutura</p><span class="skill-category">NETWORKING</span></article>
+      </div>
+      <p class="filter-feedback" id="filterFeedback" aria-live="polite">Exibindo todas as habilidades.</p>
+    </section>
+
+    <section class="section-wrap section-pad journey" id="trajetoria">
+      <div class="section-label">03 / TRAJETÓRIA</div><div class="section-heading"><h2>Aprendizado que vira <span class="gradient-text">prática.</span></h2><p>Experiências que fazem parte da minha jornada.</p></div>
+      <div class="timeline">
+        <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-date">ATUAL</div><div class="timeline-content"><span class="pill">DEVOPS</span><h3>Revoluxtec</h3><p>Atuação como DevOps, contribuindo com infraestrutura, automação e confiabilidade dos ambientes.</p></div></article>
+        <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-date">ATUAL</div><div class="timeline-content"><span class="pill">DESENVOLVIMENTO</span><h3>Porto Digital</h3><p>Atuação como desenvolvedor, ampliando a experiência prática na construção de soluções de software.</p></div></article>
+        <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-date">FORMAÇÃO</div><div class="timeline-content"><span class="pill">CESAR SCHOOL</span><h3>Veterano e colaborador da comunidade</h3><p>Vivência acadêmica com participação em monitorias, programação e troca de conhecimento.</p></div></article>
+        <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-date">EXPERIÊNCIA</div><div class="timeline-content"><span class="pill">APRENDER FAZENDO</span><h3>Estágios e monitorias</h3><p>Experiências que fortaleceram minha base técnica, comunicação e colaboração em equipe.</p></div></article>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contato"><div class="section-wrap contact-grid"><div><div class="section-label">04 / CONTATO</div><h2>Tem um desafio?<br><span class="gradient-text">Vamos conversar.</span></h2><p>Deixe uma mensagem de demonstração. Ela será salva no banco de dados deste projeto.</p><div class="contact-note"><span class="pulse"></span> Formulário conectado à API de estudo</div></div>
+      <form id="contactForm" class="contact-form"><label for="name">Seu nome</label><input id="name" name="name" placeholder="Como posso te chamar?" maxlength="80" required>
+        <label for="email">Seu e-mail</label><input id="email" name="email" type="email" placeholder="voce@exemplo.com" maxlength="160" required>
+        <label for="message">Mensagem</label><textarea id="message" name="message" placeholder="Conte um pouco sobre sua ideia..." rows="4" maxlength="1500" required></textarea>
+        <button class="button primary submit-button" type="submit">Enviar mensagem <span>↗</span></button><p id="formStatus" class="form-status" role="status"></p>
+      </form></div></section>
+
+    <section class="section-wrap messages-section"><div class="messages-head"><div><div class="section-label">DO BANCO DE DADOS</div><h2>Últimas mensagens <span class="muted">/ demo</span></h2></div><button id="refreshMessages" class="button secondary">↻ Atualizar</button></div><div id="messagesList" class="messages-list"><p class="empty-state">Carregando mensagens...</p></div></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#inicio"><span class="brand-mark">LC</span><span>lucas<span class="muted">.dev</span></span></a><span>Feito para aprender, construir e compartilhar.</span><span class="mono">© <span id="year"></span> Lucas Carvalho</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
