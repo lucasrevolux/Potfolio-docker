@@ -42,16 +42,6 @@ lucas-carvalho-portfolio/
 
 > O arquivo Compose está incluído como material de estudo; você faz a subida localmente. Não use as credenciais de exemplo em produção.
 
-## O que estudar
-
-- `depends_on` com `healthcheck`;
-- rede interna entre containers (`backend` acessa o banco pelo hostname `db`);
-- variáveis de ambiente;
-- volume persistente do PostgreSQL;
-- proxy reverso do Nginx para `/api`;
-- endpoints REST e consultas parametrizadas;
-- validação básica de formulário e tratamento de erros.
-
 ## Endpoints
 
 - `GET /api/health` — estado da API e do banco;
